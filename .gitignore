@@ -1,0 +1,45 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# VS Code settings
+.vscode/
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# Pip build
+build/
+dist/
+*.egg-info/
+
+# Python environment and packaging
+pip-wheel-metadata/
+
+# Hugging Face / Transformers caches (models & downloads)
+transformers_cache/
+cache/
+*.ckpt
+hf_cache/
+~/.cache/huggingface
+
+# Large data or model files (track separately if needed)
+*.pt
+*.pth
+*.bin
+
+# Secrets and env files
+.env
+*.pem

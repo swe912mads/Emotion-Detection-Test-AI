@@ -1,0 +1,6 @@
+flask>=2.0
+nltk>=3.6
+# transformers and torch are optional; install if you want model predictions
+# transformers>=4.0
+# If you need CPU-only PyTorch on Windows, install with:
+# pip install --index-url https://download.pytorch.org/whl/cpu torch
